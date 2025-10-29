@@ -1,0 +1,7 @@
+{
+  "name": "DX.Tech Maps Data Extractor",
+  "description": "An intelligent agent that uses advanced AI with Google Maps grounding to find business information like phone numbers, and provides an advanced analysis mode for complex queries. Results can be exported to a CSV file.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
